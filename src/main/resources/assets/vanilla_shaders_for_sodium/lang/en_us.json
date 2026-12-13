@@ -1,0 +1,8 @@
+{
+  "vanilla_shaders_for_sodium.options.page": "Terrain",
+  "vanilla_shaders_for_sodium.options.terrain_mode": "Terrain Mode",
+  "vanilla_shaders_for_sodium.options.terrain_mode.exact": "Exact",
+  "vanilla_shaders_for_sodium.options.terrain_mode.fast": "Fast",
+  "vanilla_shaders_for_sodium.options.terrain_mode.exact.tooltip": "Builds terrain the same way vanilla does, so resource pack shaders look exactly as they should. This is slower and uses more memory.",
+  "vanilla_shaders_for_sodium.options.terrain_mode.fast.tooltip": "Runs resource pack shaders on Sodium's terrain. This is a lot faster, but some packs might look slightly different to vanilla."
+}

@@ -1,0 +1,36 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "vanilla_shaders_for_sodium"
+version = "${version}"
+displayName = "Vanilla Shaders for Sodium"
+authors = "ewanhowell5195"
+description = "Makes vanilla core shader resource packs work with Sodium."
+logoFile = "assets/vanilla_shaders_for_sodium/icon.png"
+logoBlur = false
+
+[[mixins]]
+config = "vanilla_shaders_for_sodium.mixins.json"
+
+[[dependencies.vanilla_shaders_for_sodium]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neoforge},)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.vanilla_shaders_for_sodium]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft}"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.vanilla_shaders_for_sodium]]
+modId = "sodium"
+type = "required"
+versionRange = "[${sodium},)"
+ordering = "AFTER"
+side = "CLIENT"

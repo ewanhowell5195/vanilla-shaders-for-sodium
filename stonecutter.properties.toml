@@ -1,0 +1,16 @@
+mod.id = "vanilla_shaders_for_sodium"
+mod.version = "0.1.0"
+loomx.loom_version = "1.19.7"
+
+[fabric."26.4"]
+mod.minecraft = "~26.4"
+mod.java = "25"
+deps.fabric_loader = "0.20.1"
+deps.fabric_api = "0.169.3+26.4"
+deps.sodium = "0.9.4+mc26.4"
+
+[neoforge."26.4"]
+mod.minecraft = "[26.4]"
+mod.java = "25"
+deps.neoforge = "26.4.0.2-beta"
+deps.sodium = "0.9.4+mc26.4"

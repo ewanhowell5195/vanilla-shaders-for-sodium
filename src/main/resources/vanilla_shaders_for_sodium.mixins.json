@@ -1,0 +1,26 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.ewanhowell.vanillashadersforsodium.mixin",
+	"compatibilityLevel": "JAVA_${java}",
+	"client": [
+		"BuiltSectionMeshPartsMixin",
+		"ChunkBuilderMeshingTaskMixin",
+		"ChunkBuildBuffersMixin",
+		"ChunkMeshBufferBuilderMixin",
+		"DefaultChunkRendererMixin",
+		"LevelRendererMixin",
+		"RenderRegionManagerMixin",
+		"RenderRegionMixin",
+		"RenderSectionManagerMixin",
+		"ResourcePackScannerMixin",
+		"SectionRenderDispatcherAccessor",
+		"ShaderManagerConfigsMixin",
+		"ShaderManagerMixin",
+		"SodiumTerrainPipelinesMixin",
+		"TranslucentGeometryCollectorMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
