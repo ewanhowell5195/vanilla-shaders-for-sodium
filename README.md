@@ -1,5 +1,12 @@
 <p align="center"><img src="logo.png" width="600" alt="Vanilla Shaders for Sodium"></p>
 
+<p align="center">
+  <a href="https://modrinth.com/mod/vanilla-shaders-for-sodium"><img src="https://img.shields.io/modrinth/dt/vanilla-shaders-for-sodium?logo=modrinth&label=Modrinth&color=00AF5C" alt="Modrinth"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/vanilla-shaders-for-sodium"><img src="https://img.shields.io/curseforge/dt/1872534?logo=curseforge&label=CurseForge&color=F16436" alt="CurseForge"></a>
+</p>
+
+# Vanilla Shaders for Sodium
+
 This mod makes resource packs with vanilla core shaders work with Sodium!
 
 Sodium normally ignores packs that replace the terrain shaders (`terrain.vsh`, `terrain.fsh`, or the `light.glsl` and `fog.glsl` includes). With this mod they work without any changes to the pack, and Sodium no longer warns about them.
