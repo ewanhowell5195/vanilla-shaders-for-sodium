@@ -1,5 +1,5 @@
 mod.id = "vanilla_shaders_for_sodium"
-mod.version = "0.1.0"
+mod.version = "1.0.0"
 loomx.loom_version = "1.19.7"
 
 [fabric."26.4"]
