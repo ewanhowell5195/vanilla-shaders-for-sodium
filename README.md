@@ -7,9 +7,11 @@
 
 # Vanilla Shaders for Sodium
 
-This mod makes resource packs with vanilla core shaders work with Sodium!
+This mod makes resource packs with vanilla core shaders work with Sodium, unmodified!
 
-Sodium normally ignores packs that replace the terrain shaders (`terrain.vsh`, `terrain.fsh`, or the `light.glsl` and `fog.glsl` includes). With this mod they work without any changes to the pack, and Sodium no longer warns about them.
+Sodium normally ignores packs that replace the terrain shaders (`terrain.vsh`, `terrain.fsh`, or the `light.glsl` and `fog.glsl` includes). This mod makes Sodium use the pack's vanilla shaders instead, so the pack works without any changes, and Sodium no longer warns about it.
+
+This is not a way to edit Sodium's own shaders. Packs made for vanilla work as they are, with no Sodium specific files needed.
 
 ## Requirements
 
